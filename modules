@@ -1,5 +1,5 @@
 OPENWRT_REPO=https://github.com/openwrt/openwrt.git
-OPENWRT_COMMIT=c704e389ba0376a1c0a83f6ac68df46042356748
+OPENWRT_COMMIT=3533fa0b875efb70c413c2046ec27f4b7bda205e
 
 PACKAGES_PACKAGES_REPO=https://github.com/openwrt/packages.git
 PACKAGES_PACKAGES_COMMIT=a0adbab2c274e64a2d6a21833b3cfe7edf53b102
