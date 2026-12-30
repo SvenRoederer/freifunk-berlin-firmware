@@ -2,7 +2,7 @@ OPENWRT_REPO=https://github.com/openwrt/openwrt.git
 OPENWRT_COMMIT=218fac3ebf7d68c9277de724252215edafa3085f
 
 PACKAGES_PACKAGES_REPO=https://github.com/openwrt/packages.git
-PACKAGES_PACKAGES_COMMIT=52336aab4fe15139f90f136de9e1debe5df53ede
+PACKAGES_PACKAGES_COMMIT=fd96727ede82637deb2ea6438559a6f6411ba4cf
 
 PACKAGES_LUCI_REPO=https://github.com/openwrt/luci.git
 PACKAGES_LUCI_COMMIT=ff50f328bfa7de48669c3605274138ad77923eb0
